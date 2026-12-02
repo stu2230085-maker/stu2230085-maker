@@ -1,0 +1,48 @@
+<svg width="860" height="200" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="860" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="78%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="200" rx="14" fill="url(#bg-dark)"/>
+  <rect width="860" height="200" rx="14" fill="url(#grid-dark)"/>
+  <rect width="860" height="200" rx="14" fill="url(#glow-dark)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="198.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Subtle accent bar -->
+  <rect x="48" y="48" width="36" height="3" rx="1.5" fill="#58A6FF"/>
+
+  <!-- Name -->
+  <text x="48" y="102" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.03em">
+    takoneru
+  </text>
+
+  <!-- Handle -->
+  <text x="234" y="100" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="400">
+    @stu2230085-maker
+  </text>
+
+  <!-- Tagline -->
+  <text x="48" y="138" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.01em">
+    AI Agents &amp; MCP  ·  Local LLMs  ·  Systems &amp; Security  ·  Developer Tools
+  </text>
+
+  <!-- Minimalist right-side geometric motif -->
+  <g opacity="0.55">
+    <circle cx="776" cy="72" r="28" stroke="#58A6FF" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="776" cy="72" r="10" fill="#58A6FF" fill-opacity="0.2" stroke="#58A6FF" stroke-width="1.2"/>
+    <line x1="720" y1="138" x2="812" y2="138" stroke="#30363D" stroke-width="1.2"/>
+    <circle cx="720" cy="138" r="3" fill="#58A6FF"/>
+    <circle cx="766" cy="138" r="3" fill="#8B949E"/>
+    <circle cx="812" cy="138" r="3" fill="#30363D"/>
+  </g>
+</svg>
